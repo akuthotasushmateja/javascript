@@ -1,0 +1,7 @@
+-----git commands---
+git -v 
+git status 
+git add .
+git init 
+git commit -m "message"
+git status 
